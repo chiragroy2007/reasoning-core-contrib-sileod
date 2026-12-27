@@ -1,6 +1,6 @@
 """Public Reasoning Core API."""
 
-__version__ = "0.5.0"
+__version__ = "0.5.1"
 
 # Only the intended API is bound here. The registry's discovery internals
 # (_discover_tasks, _task_to_module_map, _dev_task_to_module_map) stay in

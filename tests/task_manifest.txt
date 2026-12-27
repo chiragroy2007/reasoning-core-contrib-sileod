@@ -108,6 +108,7 @@ checksum_scheme_inference
 chip_firing_stabilization
 chromatid_segment_ancestry
 circular_digest_mapping
+claim_support
 clarification_question
 clitic_cluster_placement
 clock_page_replacement
@@ -188,6 +189,7 @@ cyk_chart_membership
 dag_arithmetics
 dataflow_liveness
 data_lineage_trace
+date_range_extraction
 deadline_dropping
 deadline_scheduling
 deadlock_detection
@@ -241,6 +243,7 @@ ellipsis_completion
 ellipsis_reconstruction
 elliptic_curve_scalar_mul
 embedded_question_answerhood
+entity_belief_tracking
 envy_cycle_fair_allocation
 ephemeron_liveness
 episodic_feature_binding_retrieval
@@ -255,6 +258,7 @@ event_config_recovery
 event_driven_gate_simulation
 event_order_reconstruction
 event_queue_simulation
+event_state_reconstruction
 event_structure_residualization
 event_time_intervention_sensitivity
 event_triggered_execution
@@ -343,6 +347,7 @@ heap_simulation
 heap_split_nimber
 hereditary_base_rewrite
 hereditary_typed_substitution
+hidden_source
 hidden_state_filtering
 hierarchical_knockout_compositing
 hierarchical_quorum_overlap
@@ -424,6 +429,7 @@ logic_derivation
 logic_qa
 log_query_extraction
 longest_prefix_route
+lookalike_field_extraction
 loom_shed_memory
 loop_invariant_check
 loss_coverage_equivalence
@@ -491,10 +497,12 @@ multistep_abduction
 multistep_evidence_retrieval
 multistep_nli
 multivalued_dependency_closure
+multi_view_adjudication
 mvcc_visibility
 natural_deduction_line_audit
 near_tie_map
 necklace_canonical_rotation
+needle_retrieval
 negative_concord_interpretation
 negative_control_bridge_recovery
 nested_closest_world_counterfactuals
@@ -541,6 +549,7 @@ parsimony_ancestral_state_inference
 parsing_derivation
 partial_fraction_decomposition
 partial_identification_bounds
+partial_observation_calibration
 partitioned_block_surface_signatures
 partition_rim_strip_cancellation
 path_intervention_world_consistency
@@ -569,11 +578,14 @@ pivot_unpivot_transform
 planar_geometry_relations
 planning
 planning_graph_mutex_expansion
+planted_witness
 plucker_chart_transfer
 plural_predication_readings
 polarity_item_licensing
 polarization_projection_cascade
+policy_applicability
 policy_determination
+policy_under_uncertainty
 poly_euclid
 polygon_area_point_location
 polyhedral_plane_sections
@@ -587,6 +599,7 @@ portmanteau_spellout
 poset_cover_query
 posix_acl_permission
 post_tag_system_evolution
+practical_arithmetic
 pragmatic_reference_generation
 prediction_commitment_lineage
 prefix_code_decode
@@ -633,6 +646,7 @@ rational_interval_arithmetic
 rational_plane_geometry
 reaching_definitions
 reaching_defs
+record_aggregation
 record_eligibility
 record_field_extraction
 recursion_tree_cost_analysis
@@ -654,6 +668,7 @@ reidemeister_reduction_plan
 relational_gadget_synthesis
 relational_join
 relational_join_execution
+relational_span_extraction
 relation_residuation
 rely_guarantee_compatibility
 renormalization_forest_subtraction
@@ -738,12 +753,14 @@ sowing_game_simulation
 spatial_folding
 spatial_frame_relation_verdicts
 speaker_role_consistency
+spec_match_extraction
 spreadsheet_evaluation
 spreadsheet_formula_dependency
 spreadsheet_reference_copy
 stabilizer_cut_entropy
 stabilizer_tableau_simulation
 stack_sorting_discipline
+state_perturbation
 state_update_extraction
 station_packing
 stencil_depth_compositing
@@ -765,6 +782,7 @@ strip_fold_layer_order
 strongly_connected_component
 strongly_connected_components
 struct_layout_alignment
+structure_lookup_extraction
 subset_zeta_transform
 substitution_uniform_recurrence
 suffix_array_rank
@@ -782,10 +800,12 @@ syndrome_decoding
 syntax_error_detection
 systems_trace
 table_equivalence
+table_lookup
 table_qa
 table_statistics
 tag_adjunction_derivation
 take_grant_rights_derivation
+taxonomy_routing
 team_semantics_evaluation
 temporal_connective_equivalence
 temporal_logic_monitoring
